@@ -9,7 +9,8 @@
   "scripts": {
     "start": "electron .",
     "dist:win": "electron-builder --win nsis --x64",
-    "pack:win": "electron-builder --win dir --x64"
+    "pack:win": "electron-builder --win dir --x64",
+    "build": "electron-builder"
   },
   "devDependencies": {
     "electron": "^35.7.0",
